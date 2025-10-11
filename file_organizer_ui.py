@@ -44,7 +44,9 @@ class Ui_MainWindow(object):
             "\n"
             "#centralwidget{\n"
             "background-color: rgb(160,210,160)\n"
-            "}"
+            "}\n"
+            "#aboutLabel {color:black;}\n"
+            "#label {color:green;}"
         )
         self.centralwidget.setObjectName("centralwidget")
         self.verticalLayoutWidget = QtWidgets.QWidget(parent=self.centralwidget)
@@ -76,7 +78,7 @@ class Ui_MainWindow(object):
         self.btn_organize.setObjectName("btn_organize")
         self.verticalLayout.addWidget(self.btn_organize)
         self.label = QtWidgets.QLabel(parent=self.centralwidget)
-        self.label.setGeometry(QtCore.QRect(210, 50, 301, 51))
+        self.label.setGeometry(QtCore.QRect(220, 50, 301, 51))
         font = QtGui.QFont()
         font.setPointSize(25)
         font.setBold(True)
