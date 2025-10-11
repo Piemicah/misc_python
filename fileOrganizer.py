@@ -105,7 +105,22 @@ class Organizer(QMainWindow):
         ]
         compressed_formats = ["rar", "zip", "tgz", "7z", "arj", "xz", "arc"]
         program_formats = ["exe", "msi"]
-        scripts_formats = ["cpp,py,cs,java,c,h,css,js,ts,json,jsx,tsx,ipynb,sql"]
+        scripts_formats = [
+            "cpp",
+            "py",
+            "cs",
+            "java",
+            "c",
+            "h",
+            "css",
+            "js",
+            "ts",
+            "json",
+            "jsx",
+            "tsx",
+            "ipynb",
+            "sql",
+        ]
         web_formats = ["html", "htm"]
 
         folder_names = [
@@ -141,8 +156,8 @@ class Organizer(QMainWindow):
                     self.organise_format(file, "Scripts")
                 if format.lower() in web_formats:
                     self.organise_format(file, "Websites")
-                if format.lower()=="lnk":
-                    self.organise_format(file,"Shortcuts")
+                if format.lower() == "lnk":
+                    self.organise_format(file, "Shortcuts")
 
                 # This section takes care of Folders and formats not listed in the code
                 filepath = f"{self.mydir}/{file}"
